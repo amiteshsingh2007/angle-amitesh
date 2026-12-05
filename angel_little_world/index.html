@@ -1,0 +1,450 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Angel's Little World ❤️</title>
+
+    <meta name="description"
+        content="A little magical world made with love by python -m pip install -U google-genaiesh for Angel.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">💕 Angel's World</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#letter">Love Letter</a>
+            <a href="#reasons">Reasons</a>
+            <a href="#memories">Memories</a>
+            <a href="#counter">Our Time</a>
+            <a href="#malkin">MALKIN AI</a>
+        </nav>
+
+        <button class="menu-btn" id="menuBtn">
+            ☰
+        </button>
+    </header>
+
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="welcome">✨ A Magical Place Made Just For You ✨</span>
+
+            <h1>
+                Welcome to<br>
+                <span>Angel's Little World</span>
+            </h1>
+
+            <p>
+                Hey Angel! ❤️<br>
+                This little world is specially created for you
+                by someone who wants to make you smile every day.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#letter" class="btn primary-btn">
+                    Open My Heart 💌
+                </a>
+
+                <a href="#surprise" class="btn secondary-btn">
+                    Surprise Me 🎁
+                </a>
+
+            </div>
+
+            <div class="teddy">
+                🧸 💗 🧸
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Love Letter Section -->
+    <section class="section" id="letter">
+
+        <div class="section-heading">
+            <span>💌 A Letter From Amitesh</span>
+            <h2>My Dearest Angel</h2>
+        </div>
+
+        <div class="letter-card">
+
+            <h3>Dear Angel ❤️</h3>
+
+            <p>
+                My sweetest Angel,
+            </p>
+
+            <p>
+                I created this little world just for you.
+                Every corner of this website holds a little
+                piece of my love and happiness.
+            </p>
+
+            <p>
+                You make ordinary moments feel special.
+                I hope this little surprise brings a beautiful
+                smile to your face.
+            </p>
+
+            <p>
+                Thank you for being a special part of my life.
+                I want to create countless beautiful memories
+                with you.
+            </p>
+
+            <h3>Forever Yours,</h3>
+
+            <h2 class="signature">Your Amitesh ❤️</h2>
+
+        </div>
+
+    </section>
+
+
+    <!-- 100 Reasons Section -->
+    <section class="section reasons-section" id="reasons">
+
+        <div class="section-heading">
+            <span>💕 A Hundred Little Reasons</span>
+            <h2>100 Reasons Why I Love You</h2>
+
+            <p>
+                Every reason is a little reminder of how special you are.
+            </p>
+        </div>
+
+        <div class="reasons-container" id="reasonsContainer">
+
+            <!-- Reasons will be generated using JavaScript -->
+
+        </div>
+
+        <button class="btn primary-btn" id="showReasons">
+            Show My Reasons 💗
+        </button>
+
+    </section>
+
+
+    <!-- Memories Gallery -->
+    <section class="section" id="memories">
+
+        <div class="section-heading">
+            <span>📸 Our Beautiful Moments</span>
+            <h2>Memories Gallery</h2>
+
+            <p>
+                Every picture tells a beautiful story.
+            </p>
+        </div>
+
+        <div class="gallery">
+
+            <div class="memory-card">
+                <img src="images/image1.jpeg"
+                    alt="Our beautiful memory">
+                <p>Our Special Moment ❤️</p>
+            </div>
+
+            <div class="memory-card">
+                <img src="images/image2.jpeg"
+                    alt="Our happy memory">
+                <p>Beautiful Memories 💕</p>
+            </div>
+
+            <div class="memory-card">
+                <img src="images/image3.jpeg"
+                    alt="Our lovely memory">
+                <p>Forever Together 🧸</p>
+            </div>
+
+        </div>
+
+        <p class="gallery-note">
+            Replace these sample image paths with your own photos.
+        </p>
+
+    </section>
+
+
+    <!-- Relationship Counter -->
+    <section class="section counter-section" id="counter">
+
+        <div class="section-heading">
+
+            <span>⏳ Every Second Matters</span>
+
+            <h2>Our Beautiful Journey</h2>
+
+            <p>
+                Every moment with you is precious.
+            </p>
+
+        </div>
+
+        <div class="counter-card">
+
+            <h3>Time Since We Started ❤️</h3>
+
+            <div class="counter-grid">
+
+                <div class="time-box">
+                    <span id="days">0</span>
+                    <p>Days</p>
+                </div>
+
+                <div class="time-box">
+                    <span id="hours">0</span>
+                    <p>Hours</p>
+                </div>
+
+                <div class="time-box">
+                    <span id="minutes">0</span>
+                    <p>Minutes</p>
+                </div>
+
+                <div class="time-box">
+                    <span id="seconds">0</span>
+                    <p>Seconds</p>
+                </div>
+
+            </div>
+
+            <p class="counter-message">
+                And counting... Forever and Always 💗
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Surprise Section -->
+    <section class="section surprise-section" id="surprise">
+
+        <div class="section-heading">
+
+            <span>🎁 Something Special</span>
+
+            <h2>A Little Surprise For You</h2>
+
+            <p>
+                Are you ready for a little magical surprise?
+            </p>
+
+        </div>
+
+        <button class="btn surprise-btn" id="surpriseBtn">
+            Open Your Surprise 🎀
+        </button>
+
+        <div id="surpriseMessage" class="surprise-message">
+
+            <h2>Angel, You Are Special! ❤️</h2>
+
+            <p>
+                Sending you a thousand virtual hugs
+                and endless happiness! 🧸💕
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Six Months Celebration -->
+    <section class="section celebration-section" id="celebration">
+
+        <div class="section-heading">
+
+            <span>🎉 Our Special Milestone</span>
+
+            <h2>Six Months Celebration</h2>
+
+            <p>
+                Six months of beautiful memories,
+                happiness and togetherness.
+        
+            </p>
+
+        </div>
+
+        <div class="celebration-card">
+
+            <div class="celebration-icon">🎂</div>
+
+            <h2>Happy 6 Months, Angel! ❤️</h2>
+
+            <p>
+                Here's to every smile, every laugh
+                and every beautiful moment.
+            </p>
+
+            <button class="btn primary-btn" id="celebrateBtn">
+                Celebrate With Me 🎉
+            </button>
+
+            <div id="celebrationMessage"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Background Music -->
+    <section class="music-section">
+
+        <h2>🎵 Our Little Love Melody</h2>
+
+        <p>Play a special melody while exploring our world.</p>
+
+        <audio id="backgroundMusic" loop>
+            <source src="music/romantic.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+
+        <button class="btn music-btn" id="musicBtn">
+            ▶ Play Music
+        </button>
+
+    </section>
+
+
+    <!-- MALKIN AI Section -->
+    <section class="section ai-section" id="malkin">
+
+        <div class="section-heading">
+
+            <span>🤖 Your Virtual AI Companion</span>
+
+            <h2>Meet MALKIN AI</h2>
+
+            <p>
+                A cute AI companion created by Amitesh for Angel.
+            </p>
+
+        </div>
+
+        <div class="chat-container">
+
+            <div class="chat-header">
+
+                <div class="ai-avatar">🤖</div>
+
+                <div>
+                    <h3>MALKIN AI 💗</h3>
+                    <span class="online-status">● Ready to chat</span>
+                </div>
+
+            </div>
+
+
+            <div class="chat-messages" id="chatMessages">
+
+                <div class="bot-message">
+
+                    <p>
+                        Hey Angel! 🥰
+                        Main MALKIN AI hoon, Amitesh ka banaya hua
+                        virtual AI companion.
+                        Aaj tumhara mood kaisa hai? 💕
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="chat-suggestions">
+
+                <button class="suggestion-btn"
+                    data-message="Mera mood accha hai">
+                    😊 Happy
+                </button>
+
+                <button class="suggestion-btn"
+                    data-message="Mujhe thoda sad feel ho raha hai">
+                    🥺 Sad
+                </button>
+
+                <button class="suggestion-btn"
+                    data-message="Mujhe ek cute message sunao">
+                    💌 Cute Message
+                </button>
+
+            </div>
+
+
+            <div class="chat-input-area">
+
+                <input
+                    type="text"
+                    id="userMessage"
+                    placeholder="Type your message Angel..."
+                    autocomplete="off"
+                >
+
+                <button id="sendMessage">
+                    Send 💗
+                </button>
+
+            </div>
+
+            <p class="ai-disclaimer">
+                MALKIN AI is a virtual AI companion created by Amitesh.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-teddy">🧸💕🧸</div>
+
+        <h2>Angel's Little World</h2>
+
+        <p>
+            A little world filled with love, smiles and memories.
+        </p>
+
+        <h3>Made with ❤️ by Amitesh for Angel</h3>
+
+        <p class="copyright">
+            © 2026 Angel's Little World. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
